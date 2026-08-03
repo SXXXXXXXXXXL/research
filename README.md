@@ -6,8 +6,9 @@ This repository contains a structured, high-signal research dataset analyzing ho
 
 ## 📂 Repository Directory Map
 
+* [PLAYBOOK.md](file:///c:/xampp/htdocs/b2b-saas-research/PLAYBOOK.md) - **Master Playbook & SOP**: End-to-end framework, step-by-step SOP, source-cited recommendations, expert debate teardowns, rejected ideas, original ideas, and critical expert evaluations.
 * [README.md](file:///c:/xampp/htdocs/b2b-saas-research/README.md) - Project overview, selection methodology, and setup guide.
-* [research/sources.md](file:///c:/xampp/htdocs/b2b-saas-research/research/sources.md) - Master directory of the 10 selected experts, complete with social links, strategic domains, and detailed annotations.
+* [research/sources.md](file:///c:/xampp/htdocs/b2b-saas-research/research/sources.md) - Master directory of the 10 selected experts, complete with social links, strategic domains, collection dates, and detailed annotations.
 * [research/linkedin-posts/](file:///c:/xampp/htdocs/b2b-saas-research/research/linkedin-posts/) - Curated, high-value LinkedIn posts and tactical copywriting frameworks, broken down by author.
 * [research/youtube-transcripts/](file:///c:/xampp/htdocs/b2b-saas-research/research/youtube-transcripts/) - Complete text transcripts of strategy breakdowns fetched via the Supadata API.
 * [fetch-transcript.js](file:///c:/xampp/htdocs/b2b-saas-research/fetch-transcript.js) - Automated Node.js pipeline script querying the Supadata YouTube transcript API.
